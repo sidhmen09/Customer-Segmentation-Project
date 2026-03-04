@@ -87,7 +87,7 @@ This project provides an automated, data-driven approach to customer segmentatio
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/customer-segmentation.git
+git clone https://github.com/yourusername/Customer Segmentation.git
 cd customer-segmentation
 ```
 
@@ -103,12 +103,12 @@ pip install -r requirements.txt
 
 3. **Launch Jupyter Notebook**
 ```bash
-jupyter notebook customer_segmentation_with_viz.py
+jupyter notebook Customer_segmentation.py
 ```
 
 Or rename to `.ipynb`:
 ```bash
-mv customer_segmentation_with_viz.py customer_segmentation.ipynb
+mv Customer_segmentation.py customer_segmentation.ipynb
 jupyter notebook
 ```
 
@@ -500,8 +500,8 @@ furnished to do so, subject to the following conditions...
 
 **Your Name**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- GitHub: [sidhmen09](https://github.com/sidhmen09)
+- LinkedIn: [Sidharth Menon](www.linkedin.com/in/sidharth-menon-903456)
 - Email: your.email@example.com
 
 ---
