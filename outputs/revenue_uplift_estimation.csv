@@ -1,0 +1,3 @@
+cluster,segment_name,customer_count,current_revenue,estimated_uplift,uplift_pct
+0,High Value,494,1200465.1,120046.51,10.0
+1,Churn Risk,1326,800613.28,160122.66,20.0
