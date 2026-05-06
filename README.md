@@ -502,7 +502,7 @@ furnished to do so, subject to the following conditions...
 
 - GitHub: [sidhmen09](https://github.com/sidhmen09)
 - LinkedIn: [Sidharth Menon](www.linkedin.com/in/sidharth-menon-903456)
-- Email: your.email@example.com
+- Email: sidh.men0n.567@gmail.com
 
 ---
 
